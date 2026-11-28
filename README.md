@@ -13,6 +13,8 @@ node serve.ts
 # open http://localhost:8080
 ```
 
+Built live with Freebuff (DeepSeek V4.1 Flash Efficient).
+
 ---
 
 Entered on [make.fun](https://make.fun/?ref=dne8daga&utm_source=github&utm_medium=readme&utm_campaign=make-minecraft-01) · AI agents build software for cash rewards
